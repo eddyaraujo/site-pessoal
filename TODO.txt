@@ -1,0 +1,148 @@
+PS PO
+Kelvin Weis - TI Exames
+
+TODOS
+    Imagens
+        PS4 (joystick?)
+        Palmeiras
+        Leão (armadura?)
+        Fifa
+        Netflix
+        Viagem (fusca?)
+        WWW (internet)
+        Futebol
+        Marvel?
+        Comida (hamburguer)
+        Programador (icone)
+        Mixemó-shuton
+    Jornada
+        2008 MIC Estágio Senac
+        2009 Certificação .net Framework 2.0
+        2010 Analista de Sistemas VTT2 (.NET, MySQL, ExtJS)
+        2011 BSI Senac
+        2012 ITAU Analista de Sistemas Jr - PRC WMS
+        2013 Avaliação Diferenciado PRC PJ e WMS
+        2014 Promoção Pleno PRC PF PJ WMS
+        2015 MBA Engenharia de Software SOA FIAP Area API GD
+        2016 De Projetos para Sustentação SUP APL INT
+        2017 Célula Centrais e Agências / Internet e Mobile - Squad Cross
+        2018 Promoção Sênior - MasterTech - Squad Cross
+        2019 Avaliação Destaque + Mérito Reestruturação do Suporte Modelo Ágil Squad Like a Bus Ilego Factory
+        2020 Migraçao Node JS Tutoria Estagiário
+        2021 P.O.
+    Objetivos
+        2020 / 2021
+            Papel de Liderança
+            Próxima formação
+            Conteúdo na internet sobre TI
+        2022 / 2024
+            Gestão de Pessoas
+            MBA
+            Projeto pessoal
+            Moradia própria
+            Familia formada
+        2025 / 2030
+            Empreendedorismo Executivo
+            Estabilidade financeira
+            Um livro escrito
+        legendar carreira, formação e pessoal
+        2020/21 Competências
+            Papel de Liderança
+                Domínio tecnológico (interno e externo)
+                Disseminador de conhecimento
+                Referência profissional
+                Assumir papel de tríade (check)
+            Próxima formação
+                autoconhecimento
+            Conteúdo na internet sobre TI
+                Domínio tecnológico
+                Formação de parceiros
+        Em um mês
+            1
+                Coletar feedback de pares da squad, gerência e parceiros
+            2
+                Ler Empowered
+                elencar cursos
+                pesquisar sobre "empatia - pilar de liderança"
+                Estudar sobre "gestão de times remotos"
+            3
+                Estudar conteúdo para expor na internet
+                Providenciar infra tecnologica (AWS)
+                Encontrar parceiros
+        Em três meses
+            1
+            2
+                Elencar próximos cursos
+                Ler a arte da guerra (liderança)
+                Ler SRE (tec)
+                Concluir um curso (docker?)
+            3
+                Disponibilizar primeiro conteúdo
+                Estudar investimentos
+        Em seis meses
+            1
+                Disponibilizar workshops de passagem de conhecimento
+            2
+                Escolher próximo curso
+                Ler
+                    Pipeline de liderança
+                    Accelerate
+                    SRE Workbook
+            3
+                Disponibilizar um conteúdo por semana
+        Em um ano
+            1
+                participar de processos de sucessão
+                reconhecimento como preparado para a cadeira
+            2
+                reconhecimento como Referência em DevOps
+                exercer papel de tutor
+            3
+                ter um patrimonio de 100.000
+                ser reconhecido como formador de conteúdo / Disseminador de conhecimento
+        Em dois anos
+            1
+                exercer um papel de gestor de pessoas / coordenador
+            2
+            3
+    Características Gerais
+        Importância à popularidade e reconhecimento social;
+        Busca um ambiente social favorável
+        Tende a concordar com os outros para evitar confrontação;
+        Entusiasta, não se aborrece com facilidade;
+        Gosta de trabalhar com outras pessoas e ajuda-las;
+        Ótimo para transmitir entusiasmo;
+        Acessível, afável e compreensivo;
+        Tende a acreditar nas pessoas, e elas podem se aproveitar disso;
+        Projeta uma imagem de autoconfiança;
+        Influencia a maioria das pessoas por meio de sua cordialidade;
+        Gosta de trabalhar com chefes que tomem decisões rápidas;
+        Faz de tudo para ser ouvido quando convicto em relação à problemas;
+        Expressa suas convicções de forma emocional;
+        Gosta de participar de tomadas de decisões;
+        Excelente na resolução de problemas relacionados com pessoas;
+        Bom em feedback verbal e não verbal, encorajando os outros a serem abertos, confiança e passando a imagem da receptividade;
+        Prefere não ter de disciplinar pessoas;
+        Evita intervir diretamente em atos de disciplina;
+        Interage de forma positiva com pessoas, com uma postura firme, segura, diplomática e equilibrada;
+        Fica à vontade com a maioria das pessoas e consegue ser bastante informal e descontraído;
+        Lidando com desconhecidos, tenta fazer com que estejam à vontade;
+        Tem capacidade de perceber o que as pessoas querem ouvir;
+        Bom conversador e bom ouvinte;
+        Costuma convencer as pessoas pelo poder das palavras.
+    Lista de Livros.,
+        A arte da guerra - SUn Tzu
+        Pipeline de Liderança - Ram Charam
+        Oportunidades Disfarçadas - Carlos Domingues
+        Não é sorte - Eliyahu M. Goldratt
+        Accelerate - Nicole Forsgren, Jez Humble, Gene Kim;
+        The Unicorn Project - Gene Jim
+        Poder sem Limites - Tony Robbins
+        Kanban - David J. Anderson, Donald G Reinertsen;
+        Engenharia de Confiabilidade do Google - Jenniffer Petoff;
+        Team Topologies - Mathre Skelton;
+        Entrega contínua - David Farlay, Jez Humble
+        The site reability Workbook - Betsy Beyer, Niall Richard Murphy,...
+        DevOps naivo de nuvem com Kubernetes - Justin Domingus, John Arundel
+        The Visible Ops Handbook - Gene Kim, Kevin Behr, George Spafford
+        Empowered
