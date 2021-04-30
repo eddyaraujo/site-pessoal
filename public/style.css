@@ -8,7 +8,7 @@ body {
 .navbar {
   background-color: #313236;
   border-radius: 2px;
-  max-width: 800px;
+  width: 100%;
 }
 
 .navbar a {
@@ -24,14 +24,33 @@ body {
   background-color: #616266;
 }
 
+div.main {
+  width: 100%;
+  background-color: rgb(221, 221, 221);
+  margin: 5px 0px 5px 0px;
+}
+
+div.main h1 {
+  margin: 0px 5px 0px 5px;
+}
+
+div.main p {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
 .content {
   max-width: 800px; 
 }
 
+.content ul {
+  display: inline-block;
+  vertical-align: top;
+}
+ 
 .content li {
-  float: left;
   max-width: 200px;
-  margin: 2px 15px 2px 15px;
+  margin: 2px 2px 2px 2px;
 }
 
 img.topics {
@@ -40,7 +59,8 @@ img.topics {
   /* topo | direita | inferior | esquerda */
   margin: 10px 15px 10px 15px;
   padding: 0px 0px 0px 0px;
-  border: 3px solid black;
+  border: 2px solid black;
+  border-radius: 2px;
 }
 
 img.spider-man {
