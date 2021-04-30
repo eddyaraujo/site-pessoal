@@ -2,11 +2,11 @@ body {
   font-family: sans-serif;
   margin: auto;
   max-width: 1280px;
-  background-color: rgb(190, 190, 190);
+  background-color: rgb(160, 160, 220);
 }
 
 .navbar {
-  background-color: #313236;
+  background-color: #212246;
   border-radius: 2px;
   width: 100%;
 }
@@ -17,16 +17,16 @@ body {
   font-size: 15px;
   padding: 10px;
   text-decoration: none;
-}
+} 
 
 .navbar a:hover {
   color: #ffffff;
-  background-color: #616266;
+  background-color: #515276;
 }
 
 div.main {
   width: 100%;
-  background-color: rgb(221, 221, 221);
+  background-color: rgb(221, 221, 231);
   margin: 5px 0px 5px 0px;
 }
 
