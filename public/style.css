@@ -1,12 +1,12 @@
 body {
   font-family: sans-serif;
+  color: rgb(0, 0, 25);
   margin: auto;
-  max-width: 1280px;
-  background-color: rgb(160, 160, 220);
+  background-color: rgb(160, 180, 220);
 }
 
 .navbar {
-  background-color: #212246;
+  background-color: #182246;
   border-radius: 2px;
   width: 100%;
 }
@@ -14,7 +14,7 @@ body {
 .navbar a {
   color: #aaa;
   display: inline-block;
-  font-size: 15px;
+  font-size: 175%;
   padding: 10px;
   text-decoration: none;
 } 
@@ -26,7 +26,7 @@ body {
 
 div.main {
   width: 100%;
-  background-color: rgb(221, 221, 231);
+  background-color: rgb(221, 226, 255);
   margin: 5px 0px 5px 0px;
 }
 
@@ -53,13 +53,36 @@ div.main p {
   margin: 2px 2px 2px 2px;
 }
 
+div.timeline-block {
+  margin: auto;
+  border-radius: 10px;
+  background-color: white;
+  max-width: 500px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 10px 10px 10px 10px;
+  text-align: left;
+}
+
+div.timeline-block h4 {
+  margin: 0px 0px 0px 0px;
+}
+
+div.timeline-block img{
+  max-width: 200px;
+  max-height: 120px;
+  border: 1px solid rgb(100, 100, 150);
+  margin: 0px 0px 0px 0px;
+  padding: 0px 0px 0px 0px;
+}
+
 img.topics {
   max-width: 200px;
   max-height: 120px;
   /* topo | direita | inferior | esquerda */
   margin: 10px 15px 10px 15px;
   padding: 0px 0px 0px 0px;
-  border: 2px solid black;
+  border: 2px solid rgb(0, 0, 25);
   border-radius: 2px;
 }
 
