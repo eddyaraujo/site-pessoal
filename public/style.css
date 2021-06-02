@@ -117,6 +117,13 @@ div.objetivoheader {
   text-align: center;
 }
 
+div.objetivoheader img {
+  width: 15%;
+  height: 15%; 
+  max-height: 150px; 
+  margin: 5%;
+}
+
 div.legenda {
   margin: auto;
   border-radius: 10px;
