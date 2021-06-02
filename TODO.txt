@@ -146,3 +146,7 @@ TODOS
         DevOps naivo de nuvem com Kubernetes - Justin Domingus, John Arundel
         The Visible Ops Handbook - Gene Kim, Kevin Behr, George Spafford
         Empowered
+
+
+referencias
+https://www.joshwcomeau.com/animation/css-transitions/
