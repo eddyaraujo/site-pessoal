@@ -20,7 +20,7 @@ body {
 .navbar a {
   color: #aaa;
   display: inline-block;
-  font-size: 30px;
+  font-size: 200%;
   padding: 10px;
   text-decoration: none;
 } 

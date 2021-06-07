@@ -130,7 +130,7 @@ TODOS
         Tem capacidade de perceber o que as pessoas querem ouvir;
         Bom conversador e bom ouvinte;
         Costuma convencer as pessoas pelo poder das palavras.
-    Lista de Livros.,
+    Leituras.,
         A arte da guerra - SUn Tzu
         Pipeline de Liderança - Ram Charam
         Oportunidades Disfarçadas - Carlos Domingues
