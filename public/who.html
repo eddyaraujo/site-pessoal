@@ -4,14 +4,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="generator" content="GitLab Pages">
-  <title>Quem sou eu?</title>
+  <title>Quem somos</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
   <div class="navbar">
     <a href="index.html">Home</a>
-    <a href="who.html">Quem sou eu?</a>
+    <a href="who.html">Quem somos</a>
     <a href="journey.html">Jornada</a>
     <a href="objectives.html">Objetivos</a>
     <a href="books.html">Leituras</a>
@@ -19,7 +19,7 @@
   </div>
   <div id="navbar2" class="navbar">
     <a href="index.html">Home</a>
-    <a href="who.html">Quem sou eu?</a>
+    <a href="who.html">Quem somos</a>
     <a href="journey.html">Jornada</a>
     <a href="objectives.html">Objetivos</a>
     <a href="books.html">Leituras</a>
@@ -27,13 +27,15 @@
   </div>
 
   <div class="main">
+
     <div class="content">
       <h1>Edmilson Alberto de Araujo Junior (Eddy)</h1>
-      <img src="imgs/who/eddy1.jpg" title="Esse sou eu" class="topics"/>
-      <ul>
-        <li>31 anos (22/07/1989)</li>
-        <li>Paulista (meio cearense)</li>
-        <li>Casado (na prática)</li>
+      <img src="imgs/who/eddy1.jpg" title="Esse sou eu" class="personal" />
+      <ul class="personal">
+        <li>31 anos</li>
+        <li>22/07/1989</li>
+        <li>Paulista</li>
+        <li>Namorido da Renata</li>
       </ul>
       <br />
       <img src="imgs/who/joystick_ps4.jpg" title="Gamer ocasional" class="topics" />
@@ -55,21 +57,20 @@
         Sorry... Spider-Man!
       </p>
     </div>
+
     <div class="content">
       <h1>Características Gerais</h1>
-      <ul>
+      <ul id="ulCollapse" class="collapsible" style="max-height: 400px;">
         <li>Importância à popularidade e reconhecimento social;</li>
-        <li>Busca um ambiente social favorável</li>
+        <li>Busca um ambiente social favorável;</li>
+        <li>Gosta de trabalhar com outras pessoas e ajuda-las;</li>
         <li>Tende a concordar com os outros para evitar confrontação;</li>
         <li>Entusiasta, não se aborrece com facilidade;</li>
-        <li>Gosta de trabalhar com outras pessoas e ajuda-las;</li>
         <li>Ótimo para transmitir entusiasmo;</li>
         <li>Acessível, afável e compreensivo;</li>
         <li>Tende a acreditar nas pessoas, e elas podem se aproveitar disso;</li>
         <li>Projeta uma imagem de autoconfiança;</li>
         <li>Influencia a maioria das pessoas por meio de sua cordialidade;</li>
-      </ul>
-      <ul>
         <li>Gosta de trabalhar com chefes que tomem decisões rápidas;</li>
         <li>Faz de tudo para ser ouvido quando convicto em relação à problemas;</li>
         <li>Expressa suas convicções de forma emocional;</li>
@@ -79,8 +80,6 @@
           receptividade;</li>
         <li>Prefere não ter de disciplinar pessoas;</li>
         <li>Evita intervir diretamente em atos de disciplina;</li>
-      </ul>
-      <ul>
         <li>Interage de forma positiva com pessoas, com uma postura firme, segura, diplomática e equilibrada;</li>
         <li>Fica à vontade com a maioria das pessoas e consegue ser bastante informal e descontraído;</li>
         <li>Lidando com desconhecidos, tenta fazer com que estejam à vontade;</li>
@@ -88,10 +87,28 @@
         <li>Bom conversador e bom ouvinte;</li>
         <li>Costuma convencer as pessoas pelo poder das palavras.</li>
       </ul>
+      <button id="btnCollapse" class="collapsible">...</button>
     </div>
+
+    <script>
+      var btn = document.getElementById("btnCollapse");
+      btn.addEventListener("click", function () {
+        this.classList.toggle("active");
+        var content = document.getElementById("ulCollapse");
+        if (content.style.maxHeight) {
+          content.style.maxHeight = null;
+          btn.innerHTML = "^";
+        } else {
+          content.style.maxHeight = "400px";
+          btn.innerHTML = "...";
+        }
+      });
+    </script>
+
     <div class="social">
       <h2>Social</h2>
-      <a href="https://www.linkedin.com/in/edmilson-junior-98124047/"><img src="imgs/social/linkedin1.png" title="LinkedIn" /></a>
+      <a href="https://www.linkedin.com/in/edmilson-junior-98124047/"><img src="imgs/social/linkedin1.png"
+          title="LinkedIn" /></a>
       <a href="https://www.facebook.com/edmilson.araujo.79"><img src="imgs/social/facebook1.png" title="Facebook" /></a>
       <a href="https://twitter.com/Eddy_Araujo"><img src="imgs/social/twitter1.png" title="Twitter" /></a>
       <a href="https://www.instagram.com/eddy_araujo/"><img src="imgs/social/instagram1.png" title="Instagram" /></a>

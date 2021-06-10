@@ -20,7 +20,7 @@ body {
 .navbar a {
   color: #aaa;
   display: inline-block;
-  font-size: 200%;
+  font-size: 46px;
   padding: 10px;
   text-decoration: none;
 } 
@@ -39,11 +39,23 @@ div.main {
 
 div.main h1 {
   margin: 0px 5px 0px 5px;
+  font-size: 62px;
+  text-align: justify;
 }
 
-div.main p {
+.content p {
   margin-left: 5px;
   margin-right: 5px;
+  font-size: 36px;
+  text-align: justify;
+}
+
+.content {
+  margin: auto;
+  border-radius: 10px;
+  background-color: white;
+  max-width: 800px;
+  text-align: center;
 }
 
 .content {
@@ -58,11 +70,34 @@ div.main p {
   display: inline-block;
   vertical-align: top;
   text-align: justify;
+  font-size: 18px;
+}
+.content ul.personal {
+  width: 46%;
 }
  
 .content li {
-  max-width: 200px;
-  margin: 2px 2px 2px 2px;
+  font-size: 32px;
+  margin: 10px 10px 10px 10px;
+}
+
+.content ul.personal li {
+  font-size: 36px;
+}
+
+.content ul.collapsible {
+  overflow: hidden;
+  transition: max-height 1s;
+  will-change: max-height;
+}
+
+.content button.collapsible {
+  border: none;
+  width: 100%;
+  background-color: #ffffff;
+  background-image: linear-gradient(to bottom, white, gray);
+  font-size: 32px;
+  cursor: pointer;
 }
 
 div.social {
@@ -185,20 +220,29 @@ div.objetivos img {
   border: 1px solid #0c0f38;
 }
 
-img.topics {
-  max-width: 200px;
-  max-height: 120px;
+img.personal {  
+  width: 46%;
   /* topo | direita | inferior | esquerda */
-  margin: 10px 15px 10px 15px;
-  padding: 0px 0px 0px 0px;
-  border: 2px solid #0c0f38;
-  border-radius: 2px;
+  margin: -2px -3px -2px -2px !important;
+  /*margin: 0px 0px 0px 0px;*/
+  /*padding: -2px -3px -2px -2px;*/
+  padding: 0px 0px 0px 0px !important;
+  border: 0px; 
+}
+
+img.topics {  
+  max-height: 150px;
+  /* topo | direita | inferior | esquerda */
+  margin: -2px -3px -2px -2px !important;
+  /*margin: 0px 0px 0px 0px;*/
+  /*padding: -2px -3px -2px -2px;*/
+  padding: 0px 0px 0px 0px !important;
+  border: 0px;
   transition: transform .2s; /* Animation */
 }
 
 img.topics:hover {
   transform: scale(1.5); /* (150% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
-  border: 2px solid #1f3f99;
 }
 
 img.spider-man {
