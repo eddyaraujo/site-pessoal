@@ -151,3 +151,100 @@ TODOS
 referencias
 https://www.joshwcomeau.com/animation/css-transitions/
 https://www.websiteplanet.com/pt-br/webtools/free-qr-code-generator/
+
+https://www.aws.training/Details/eLearning?id=60697
+
+AWS 1 - Definição de núvem
+    Seis vantagens de cloud computing
+        Trocar capex por opex
+        Benefícios de economia de escalonamento
+        Parar de se preocupar com capacitação
+        Aumentar velocidade e agilidade (performance e entrega dos recursos)
+        Foco no que importa
+        Ser global em minutos
+    Categoria de serviços
+        Exemplos
+            Computacionais
+            Custos
+            Redes
+            Armazenamento
+            Banco de dados
+        Console da AWS
+        AWS Cli (linha de comando)
+        Review 
+            Amazon CloudWatch: Completa visibilidade dos seus recursos e aplicações cloud (painel do avião)
+            Elastic Load Balancing
+            Application Auto Scaling
+                Entrega aplicações de alta disponibilidade que escala sobre demanda
+            AWS Database Services: Roda bases SQL ou Não SQL sem sobrecarga (overhead) de gerenciamento
+            AWS CloudFormation: Infraestrutura como código
+            AWS Elastic Beanstalk: Implanta sua aplicação da maneira mais simples possível
+            AWS Direct Connect: Conexão dedicada do seu "promisses" para AWS
+            Amazou Route 53: DNS 
+            AWS Lambda: Rodar código sem se preocupar com gerenciar servidores
+            Amazon CloudFront: (cache, dados mais próximos do usuário) Entrega seu conteudo através de uma rede massivamente escalada e disponível globalmente
+        Well-Architected Framework
+            Guia para desenhar infraestrutura
+            Cinco pilares:
+                Excelencia operacional
+                Segurança
+                Confiabilidade (reability)
+                Eficiencia de performance
+                Otimização de custo
+AWS 2 - Segurança
+    Prioridade 0 (top)
+        Design para Segurança
+        Constantemente monitorado
+        Altamente automado
+        Altamente avaliado
+        Altamente creditado
+    Responsabilidade compartilhada
+        Cliente
+        AWS
+    AWS Identity and Access Management (IAM)
+        Controla acessos aos recursos AWS
+            IAM User: pessoa ou aplicação que interage com AWS
+            Group: pessoas com uma permissão
+            Role: nível de permissão
+        Amazon Inspector
+            Automated securty assessment as a service
+        AWS Shield
+            Um serviço de proteção de DDoS gerenciado
+            Sempre em detecção e mitigação
+        Processos de auditoria, certificado e acreditações
+            aws.amazon.com/compliance
+            Compliance da AWS: https://aws.amazon.com/pt/compliance/programs/
+AWS 3 - Tecnologia
+    Regiões
+        Regiões
+        Zonas de disponibilidade
+        Pontos de presença
+    Amazon EC2 (Elastic computing cache)
+        Máquina virtual
+    Amazon Elastic Block Store (EBS)
+        Armazenamento persistente
+        SSD
+        HDD
+    Amazon S3
+        Data armazenada em baldes (buckets)
+        Area de Armazenamento de dados ilimitado
+    Amazon Virtual Private Cloud (Amazon VPC)
+
+AWS 4 - Billing and Pricing (cobranças e precificação)
+    Como paga na AWS
+        Pay as you go
+        Save when you reserve
+        Pay less by using more
+    Conceitos de precificação
+        Computação
+            por hora/segundo
+            varia por tipo de instancia
+        Armazenamento
+            por GB
+        Transferência
+            Por saída de dados (não entrada)
+            por GB
+    Tech Suporte
+
+AWS - Henrique Ferreira (Organizador, Apresentador)para Todos
+ferhenri.com.br
