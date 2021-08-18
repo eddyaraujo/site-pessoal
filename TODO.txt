@@ -151,6 +151,7 @@ TODOS
 referencias
 https://www.joshwcomeau.com/animation/css-transitions/
 https://www.websiteplanet.com/pt-br/webtools/free-qr-code-generator/
+https://html5up.net/phantom
 
 https://www.aws.training/Details/eLearning?id=60697
 
