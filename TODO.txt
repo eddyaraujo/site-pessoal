@@ -152,6 +152,7 @@ referencias
 https://www.joshwcomeau.com/animation/css-transitions/
 https://www.websiteplanet.com/pt-br/webtools/free-qr-code-generator/
 https://html5up.net/phantom
+https://www.elegantthemes.com/blog/resources/how-to-use-html5-video-to-create-animated-gifs-at-smaller-file-sizes
 
 https://www.aws.training/Details/eLearning?id=60697
 
@@ -249,3 +250,14 @@ AWS 4 - Billing and Pricing (cobranças e precificação)
 
 AWS - Henrique Ferreira (Organizador, Apresentador)para Todos
 ferhenri.com.br
+
+Predictive scaling automatically schedules the right number of Amazon EC2 instances based on predicted demand.
+To scale faster, you can use dynamic scaling and predictive scaling together.
+
+I/O x Processamento
+Nove grávidas não fazem um filho em um mês. / Nine pregnant women do not have a child in a month.
+Uma grávida não faz nove filhos em nove meses. / A pregnant woman does not have nine children in nine months.
+Nove grávidas podem fazer nove filhos em nove meses. / Nine pregnant women can have nine children in nine months.
+Ou mais ou menos isso. / Or something like that.
+
+https://www.concurrencylabs.com/blog/choose-your-aws-region-wisely/
