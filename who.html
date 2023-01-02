@@ -76,7 +76,10 @@
 					</div>
 				</div>
 				<ul>
-					<li>31 anos</li>
+					<li id="idade">30 e tantos anos</li>
+					<script>
+						document.getElementById("idade").innerHTML =  new Date(Date.now() - new Date("1989-07-22")).getUTCFullYear() - 1970 + " anos";
+					</script>
 					<li>22/07/1989</li>
 					<li>Paulista</li>
 					<li>Marido da Renata</li>
