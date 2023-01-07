@@ -231,7 +231,6 @@ AWS 3 - Tecnologia
         Data armazenada em baldes (buckets)
         Area de Armazenamento de dados ilimitado
     Amazon Virtual Private Cloud (Amazon VPC)
-
 AWS 4 - Billing and Pricing (cobranças e precificação)
     Como paga na AWS
         Pay as you go
