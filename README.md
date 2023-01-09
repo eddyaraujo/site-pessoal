@@ -1,5 +1,4 @@
-![Build Status](https://gitlab.com/pages/plain-html/badges/master/build.svg)
-
+URL do site: https://master.dh5ft98m6q3ie.amplifyapp.com/
 ---
 
 Example plain HTML site using GitLab Pages.
