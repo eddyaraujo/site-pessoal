@@ -141,17 +141,19 @@
 			<div class="inner">
 				<section>
 					<h2>Entre em contato</h2>
-					<form method="post" action="#">
+					<form method="post" action="https://formsubmit.co/edmilsonaraujo@outlook.com">
 						<div class="fields">
 							<div class="field half">
-								<input type="text" name="name" id="name" placeholder="Nome" />
+								<input type="text" name="name" id="name" placeholder="Nome" required />
 							</div>
 							<div class="field half">
-								<input type="email" name="email" id="email" placeholder="Email" />
+								<input type="email" name="email" id="email" placeholder="Email" required />
 							</div>
 							<div class="field">
-								<textarea name="message" id="message" placeholder="Mensagem"></textarea>
+								<textarea name="message" id="message" placeholder="Mensagem" required></textarea>
 							</div>
+							<input type="hidden" name="_subject" value="Novo e-mail vindo do site pessoal!">
+							<input type="hidden" name="_next" value="https://www.eddyaraujo.com/send.html">
 						</div>
 						<ul class="actions">
 							<li><input type="submit" value="Enviar" class="primary" /></li>
@@ -168,7 +170,7 @@
 						<li><a href="https://gitlab.com/eddy_araujojr" class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>
 						<li><a href="https://eddyaraujo.wordpress.com/" class="icon brands style2 fa-wordpress"><span class="label">WordPress</span></a></li>
 						<li><a href="#" class="icon solid style2 fa-phone"><span class="label">Phone</span></a></li>
-						<li><a href="#" class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
+						<li><a href="mailto:edmilsonaraujo@outlook.com" class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
 					</ul>
 				</section>
 				<ul class="copyright">
