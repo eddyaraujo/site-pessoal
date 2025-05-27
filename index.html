@@ -54,9 +54,10 @@
 			</ul>
 			<span>Status do Facebook: </span>
 			<span id="spnStatus"></span>
-			
-			<fb:login-button id="fbLb" visible="true" scope="public_profile,email" onlogin="checkLoginState();">
-			</fb:login-button>
+			<div id="divFblb">
+				<fb:login-button id="fbLb" scope="email" onlogin="checkLoginState();"></fb:login-button>
+			</div>
+			<span id="spnResponse"></span>
 		</nav>
 
 		<!-- Main -->
@@ -207,9 +208,10 @@
 					break;
 				case "connected":
 					traducao = "conectado"
-					spnStatus=document.getElementById("fbLb").visible = "false";
+					spnStatus=document.getElementById("divFblb").style.display = "none";
 					FB.login(function(response) {
 						console.log(response);
+						spnStatus=document.getElementById("spnResponse").innerHTML = response;
 					}, {scope: 'email'});
 					break;
 				default:
