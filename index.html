@@ -55,9 +55,7 @@
 			<span>Status do Facebook: </span>
 			<span id="spnStatus"></span>
 			
-			<fb:login-button 
-			scope="public_profile,email"
-			onlogin="checkLoginState();">
+			<fb:login-button id="fbLb" visible="true" scope="public_profile,email" onlogin="checkLoginState();">
 			</fb:login-button>
 		</nav>
 
@@ -204,11 +202,15 @@
 				case "unknown":
 					traducao = "desconectado"
 					break;
-				case "connected":
-					traducao = "conectado"
-					break;
 				case "not_authorized":
 					traducao = "app não autorizado"
+					break;
+				case "connected":
+					traducao = "conectado"
+					spnStatus=document.getElementById("fbLb").visible = "false";
+					FB.login(function(response) {
+						console.log(response);
+					}, {scope: 'email'});
 					break;
 				default:
 					break;
@@ -228,7 +230,7 @@
 			appId      : '440987790681495',
 			cookie     : true,
 			xfbml      : true,
-			version    : 'v18.0'
+			version    : 'v22.0'
 			});
 			
 			FB.AppEvents.logPageView();
