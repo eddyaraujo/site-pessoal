@@ -198,7 +198,7 @@
 	
 	<script>
 		function statusChangeCallback(response) {
-			console.log("Resposta do status do facebook: "+response);
+			console.log("Resposta do status do facebook: "+ JSON.stringify(response));
 			let traducao = "indeterminado";
 			switch (response.status) {
 				case "unknown":
@@ -210,12 +210,7 @@
 				case "connected":
 					traducao = "conectado"
 					spnStatus=document.getElementById("divFblb").style.display = "none";
-					console.log("Chamando FB.login");
-					FB.login(function(response) {
-						console.log("Resposta de FB.login");
-						console.log(response);
-						spnStatus=document.getElementById("spnResponse").innerHTML = response;
-					}, {scope: 'email'});
+					getUserData();
 					break;
 				default:
 					break;
@@ -223,10 +218,17 @@
 			spnStatus=document.getElementById("spnStatus").innerHTML = traducao;
 		};
 
-		
 		function checkLoginState() {
 			FB.getLoginStatus(function(response) {
 				statusChangeCallback(response);
+			});
+		}
+
+		function getUserData() {
+			console.log('Resgatando dados do usuário');
+			FB.api('/me', function(response) {
+				console.log('dados: ' + JSON.stringify(response));
+				document.getElementById('spnResponse').innerHTML = 'Bem vindo, ' + response.name + '!';
 			});
 		}
 
