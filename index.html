@@ -198,7 +198,6 @@
 	
 	<script>
 		function statusChangeCallback(response) {
-			console.log("Resposta do status do facebook: "+ JSON.stringify(response));
 			let traducao = "indeterminado";
 			switch (response.status) {
 				case "unknown":
@@ -226,7 +225,7 @@
 
 		function getUserData() {
 			console.log('Resgatando dados do usuário');
-			FB.api('/me', function(response) {
+			FB.api('/me?fields=email', function(response) {
 				console.log('dados: ' + JSON.stringify(response));
 				document.getElementById('spnResponse').innerHTML = 'Bem vindo, ' + response.name + '!';
 			});
@@ -256,7 +255,6 @@
 			fjs.parentNode.insertBefore(js, fjs);
 		}(document, 'script', 'facebook-jssdk'));
 
-		
 	</script>
 
 </body>
