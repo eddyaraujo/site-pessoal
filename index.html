@@ -225,7 +225,7 @@
 
 		function getUserData() {
 			console.log('Resgatando dados do usuário');
-			FB.api('/me?fields=email', function(response) {
+			FB.api('/me', {fields: 'id,name,email'}, function(response) {
 				console.log('dados: ' + JSON.stringify(response));
 				document.getElementById('spnResponse').innerHTML = 'Bem vindo, ' + response.name + '!';
 			});
@@ -243,7 +243,7 @@
 
 			FB.getLoginStatus(function(response) {
 				statusChangeCallback(response);
-			});
+			}, );
 			
 		};
 
