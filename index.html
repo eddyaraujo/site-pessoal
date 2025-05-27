@@ -41,7 +41,6 @@
 
 		<!-- Menu -->
 		<nav id="menu">
-			<span id="spnStatus">Teste status</span>
 			<h2>Menu</h2>
 			<ul>
 				<li><a href="index.html">Home</a></li>
@@ -53,6 +52,13 @@
 				<li><a href="https://gitlab.com/eddy_araujojr/site-pessoal">Repositório</a></li>
 				<li><a href="tdc2024.html">TDC2024</a></li>
 			</ul>
+			<span>Status do Facebook: </span>
+			<span id="spnStatus"></span>
+			
+			<fb:login-button 
+			scope="public_profile,email"
+			onlogin="checkLoginState();">
+			</fb:login-button>
 		</nav>
 
 		<!-- Main -->
@@ -193,8 +199,29 @@
 	
 	<script>
 		function statusChangeCallback(response) {
-			spnStatus=document.getElementById("spnStatus").innerHTML = response.status;
+			let traducao = "indeterminado";
+			switch (response.status) {
+				case "unknown":
+					traducao = "desconectado"
+					break;
+				case "connected":
+					traducao = "conectado"
+					break;
+				case "not_authorized":
+					traducao = "app não autorizado"
+					break;
+				default:
+					break;
+			}
+			spnStatus=document.getElementById("spnStatus").innerHTML = traducao;
 		};
+
+		
+		function checkLoginState() {
+			FB.getLoginStatus(function(response) {
+				statusChangeCallback(response);
+			});
+		}
 
 		window.fbAsyncInit = function() {
 			FB.init({
