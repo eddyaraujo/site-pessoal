@@ -41,6 +41,7 @@
 
 		<!-- Menu -->
 		<nav id="menu">
+			<span id="spnStatus">Teste status</span>
 			<h2>Menu</h2>
 			<ul>
 				<li><a href="index.html">Home</a></li>
@@ -189,6 +190,38 @@
 	<script src="assets/js/breakpoints.min.js"></script>
 	<script src="assets/js/util.js"></script>
 	<script src="assets/js/main.js"></script>
+	
+	<script>
+		function statusChangeCallback(response) {
+			spnStatus=document.getElementById("spnStatus").innerHTML = response.status;
+		};
+
+		window.fbAsyncInit = function() {
+			FB.init({
+			appId      : '440987790681495',
+			cookie     : true,
+			xfbml      : true,
+			version    : 'v18.0'
+			});
+			
+			FB.AppEvents.logPageView();
+
+			FB.getLoginStatus(function(response) {
+				statusChangeCallback(response);
+			});
+			
+		};
+
+		(function(d, s, id){
+			var js, fjs = d.getElementsByTagName(s)[0];
+			if (d.getElementById(id)) {return;}
+			js = d.createElement(s); js.id = id;
+			js.src = "https://connect.facebook.net/en_US/sdk.js";
+			fjs.parentNode.insertBefore(js, fjs);
+		}(document, 'script', 'facebook-jssdk'));
+
+		
+	</script>
 
 </body>
 
