@@ -198,6 +198,7 @@
 	
 	<script>
 		function statusChangeCallback(response) {
+			console.log("Resposta do status do facebook: "+response);
 			let traducao = "indeterminado";
 			switch (response.status) {
 				case "unknown":
@@ -209,7 +210,9 @@
 				case "connected":
 					traducao = "conectado"
 					spnStatus=document.getElementById("divFblb").style.display = "none";
+					console.log("Chamando FB.login");
 					FB.login(function(response) {
+						console.log("Resposta de FB.login");
 						console.log(response);
 						spnStatus=document.getElementById("spnResponse").innerHTML = response;
 					}, {scope: 'email'});
