@@ -411,3 +411,9 @@ img { max-width: 100%; height: auto; }
   border: 1px solid var(--border);
   background: var(--surface);
 }
+
+/* Palestras do TDC 2024 */
+.talk-meta { color: var(--muted); margin-top: -0.5rem; }
+.talk h3 { margin: 1.25rem 0 0.5rem; }
+.talk-messages { max-width: 44rem; padding-left: 1.25rem; }
+.talk-messages li { margin-bottom: 0.375rem; }
