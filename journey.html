@@ -1,270 +1,183 @@
-<!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-	<title>Jornada</title>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<noscript>
-		<link rel="stylesheet" href="assets/css/noscript.css" />
-	</noscript>
-	<style>
-		blockquote img {
-			max-width: 200px;
-			max-height: 120px;
-		}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jornada — Eddy Araujo</title>
+  <meta name="description" content="Jornada profissional de Eddy Araujo: do estágio no Senac em 2008 a Tech Product Manager de plataforma de microsserviços e Open Banking, passando por engenharia de integração, product ownership e tech lead.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jornada — Eddy Araujo">
+  <meta property="og:description" content="Da engenharia à gestão de produto: plataformas críticas, APIs, incidentes e liderança de times de engenharia desde 2008.">
+  <meta property="og:url" content="https://eddyaraujo.com/journey.html">
+  <meta property="og:image" content="https://eddyaraujo.com/images/who/eddy1.jpg">
+  <link rel="canonical" href="https://eddyaraujo.com/journey.html">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    // Aplica o tema salvo antes da pintura para evitar piscada.
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) { /* sem armazenamento: usa o tema do sistema */ }
+    })();
+  </script>
 </head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<body class="is-preload">
-	<!-- Wrapper -->
-	<div id="wrapper">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Eddy Araujo</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="journey.html" aria-current="page">Jornada</a></li>
+          <li><a href="books.html">Leituras</a></li>
+          <li><a href="https://eddyaraujo.wordpress.com/" target="_blank" rel="noopener">Blog</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Alternar tema claro e escuro">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <a class="btn btn-primary btn-small" href="https://www.linkedin.com/in/edmilson-araujo-98124047" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </header>
 
-		<!-- Header -->
-		<header id="header">
-			<div class="inner">
+  <main id="conteudo">
+    <section class="page-head container" aria-labelledby="jornada-titulo">
+      <h1 id="jornada-titulo">Jornada</h1>
+      <p>Atuo com tecnologia desde 2008 e construí a carreira da engenharia à gestão de produto. Abaixo, os marcos dessa trajetória, do mais recente ao início.</p>
+    </section>
 
-				<!-- Logo -->
-				<a href="index.html" class="logo">
-					<span class="symbol"><img src="images/logo.svg" alt="" /></span><span class="title">Site Pessoal do Eddy</span>
-				</a>
+    <section class="section container" aria-label="Linha do tempo profissional">
+      <ol class="timeline timeline-full">
+        <li>
+          <span class="timeline-year">2025 — atual</span>
+          <div>
+            <h2>Tech Product Manager — Itaú Unibanco</h2>
+            <p>Plataforma de microsserviços e Open Banking, na squad Poseidon. Liderança de times de engenharia em plataformas e sistemas críticos de alta disponibilidade, gestão de produtos de infraestrutura para microsserviços e integrações externas de Open Finance e Open Insurance, em contexto regulatório BACEN/SUSEP, com conformidade, SLA e tratamento de incidentes. Evolução de service mesh com Istio/EKS e Service Connect/ECS, com foco em governança, observabilidade, resiliência e escalabilidade.</p>
+            <p class="timeline-images">
+              <img src="images/journey/product_manager.jpg" alt="Ilustração de gestão de produto" loading="lazy">
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2024</span>
+          <div>
+            <h2>Tech Lead, cloud e dados — Itaú Unibanco</h2>
+            <p>Liderança técnica da nova plataforma do Mapa de Habilidades, em Angular e Go, com arquitetura serverless na AWS: Lambda, persistência em DynamoDB e processamento em Python para geração de insights. Solução escalável, leve e de baixo custo.</p>
+            <p class="timeline-images">
+              <img src="images/journey/tech_lead.jpg" alt="Ilustração de liderança técnica" loading="lazy">
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2021 — 2023</span>
+          <div>
+            <h2>Product Owner de modernização — Itaú Unibanco</h2>
+            <p>Liderança da modernização de APIs críticas dos canais digitais, com segurança de APIs e autenticação/autorização via JWT, migração para a AWS, adoção de GitHub e CI/CD e repatriação do suporte, aumentando o ownership das squads. Entregas complexas sem impacto ao cliente. Em 2023, atuação no Mapa de Habilidades de Tecnologia.</p>
+            <p class="timeline-images">
+              <img src="images/journey/po1.jfif" alt="Ilustração de product owner" loading="lazy">
+              <img src="images/journey/aws1.png" alt="Logotipo da Amazon Web Services" loading="lazy">
+              <img src="images/journey/python1.png" alt="Logotipo da linguagem Python" loading="lazy">
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2018 — 2020</span>
+          <div>
+            <h2>Engenheiro de software de integração — Itaú Unibanco</h2>
+            <p>Analista de sistemas sênior e engenheiro de integração: desenvolvimento e sustentação de APIs Node.js e web services .NET dos canais digitais, atuação em incidentes críticos e war rooms, evolução de monitoramento e resposta proativa. Reconhecimentos internos em 2019, reestruturação do suporte em modelo ágil e migração para Node.js em 2020, com tutoria de estagiário.</p>
+            <p class="timeline-images">
+              <img src="images/journey/node1.png" alt="Logotipo do Node.js" loading="lazy">
+              <img src="images/journey/mastertech1.jpg" alt="Registro da MasterTech, em 2018" loading="lazy">
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2014 — 2018</span>
+          <div>
+            <h2>Analista de sistemas pleno — Itaú Unibanco</h2>
+            <p>Desenvolvimento, sustentação e evolução de APIs Node.js para canais digitais de alto volume e criticidade, arquitetura de integração entre sistemas internos e canais, monitoramento e análise de logs com Splunk apoiando troubleshooting e resposta a incidentes em produção, e trabalho com Kanban. Em 2016, a virada de projetos para sustentação; em 2017, células de centrais, agências, internet e mobile.</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2014 — 2015</span>
+          <div>
+            <h2>MBA em Engenharia de Software — FIAP</h2>
+            <p>MBA em Engenharia de Software orientada a serviços, concluído em 2015.</p>
+            <p class="timeline-images">
+              <img src="images/journey/fiap1.png" alt="Logotipo da FIAP" loading="lazy">
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2012 — 2014</span>
+          <div>
+            <h2>Analista de sistemas júnior — Itaú Unibanco</h2>
+            <p>Entrada no Itaú em 2012. Desenvolvimento e manutenção de aplicações .NET para centrais de atendimento, análise e troubleshooting de incidentes em produção, projetos em modelos Waterfall e Scrum.</p>
+            <p class="timeline-images">
+              <img src="images/journey/itau2.png" alt="Logotipo do Itaú Unibanco" loading="lazy">
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2010 — 2012</span>
+          <div>
+            <h2>Analista e desenvolvedor de sistemas — Vector Two Technologies</h2>
+            <p>Desenvolvimento de sistemas com .NET, MySQL e ExtJS.</p>
+            <p class="timeline-images">
+              <img src="images/journey/vtt2.jfif" alt="Registro da Vector Two Technologies" loading="lazy">
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2007 — 2011</span>
+          <div>
+            <h2>Bacharel em Sistemas de Informação — Senac</h2>
+            <p>Graduação no Centro Universitário Senac, em São Paulo, concluída em 2011.</p>
+            <p class="timeline-images">
+              <img src="images/journey/senac1.jfif" alt="Centro Universitário Senac" loading="lazy">
+              <img src="images/journey/sisti2.png" alt="Ilustração de sistemas de informação" loading="lazy">
+            </p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2008 — 2010</span>
+          <div>
+            <h2>Desenvolvedor de sistemas — Senac</h2>
+            <p>Início em tecnologia como estagiário no Centro de Inovação da Microsoft, no Senac, e depois desenvolvedor de sistemas. Em 2009, certificação .NET Framework 2.0.</p>
+            <p class="timeline-images">
+              <img src="images/journey/microsoft1.jfif" alt="Centro de Inovação da Microsoft no Senac" loading="lazy">
+              <img src="images/journey/mcts1.png" alt="Selo da certificação .NET Framework 2.0" loading="lazy">
+            </p>
+          </div>
+        </li>
+      </ol>
+      <p>Perfil completo e atualizado no <a href="https://www.linkedin.com/in/edmilson-araujo-98124047" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    </section>
+  </main>
 
-				<!-- Nav -->
-				<nav>
-					<ul>
-						<li><a href="#menu">Menu</a></li>
-					</ul>
-				</nav>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="ano-atual">2026</span> Eddy Araujo</p>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/edmilson-araujo-98124047" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/eddyaraujo" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.instagram.com/eddy_araujo/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://github.com/eddyaraujo/site-pessoal" target="_blank" rel="noopener">Código deste site</a></li>
+      </ul>
+    </div>
+  </footer>
 
-			</div>
-		</header>
-
-		<!-- Menu -->
-		<nav id="menu">
-			<h3>Menu</h3>
-			<ul>
-				<li><a href="index.html">Home</a></li>
-				<li><a href="who.html">Quem somos</a></li>
-				<li><a href="journey.html">Jornada</a></li>
-				<li><a href="objectives.html">Objetivos</a></li>
-				<li><a href="books.html">Leituras</a></li>
-				<li><a href="https://eddyaraujo.wordpress.com/">Blog</a></li>
-				<li><a href="https://github.com/eddyaraujo/site-pessoal">Repositório</a></li>
-			</ul>
-		</nav>
-
-		<!-- Main -->
-		<div id="main">
-			<div class="inner">
-
-				<h3>2008, em <a href="https://www.sp.senac.br/centrouniversitario">Centro Universitário Senac</a>, São
-					Paulo.</h3>
-				<blockquote>
-					Estagiário no Centro de Inovação da Microsoft.
-					<br />
-					<img src="images/journey/senac1.jfif" alt="" />
-					<img src="images/journey/microsoft1.jfif" alt="" />
-				</blockquote>
-
-				<h3>2009, em São Paulo.</h3>
-				<blockquote>
-					Certificação .net Framework 2.0.
-					<br />
-					<img src="images/journey/mcts1.png" alt="" />
-				</blockquote>
-
-				<h3>2010, <a href="https://www.vtt.com.br/">VTT</a>, São Paulo.</h3>
-				<blockquote>
-					Analista de Sistemas (.NET, MySQL, ExtJS)
-					<br />
-					<img src="images/journey/vtt2.jfif" alt="" />
-				</blockquote>
-
-				<h3>2011, em <a href="https://www.sp.senac.br/centrouniversitario">Centro Universitário Senac</a>, São Paulo.</h3>
-				<blockquote>
-					Analista de Sistemas (.NET, MySQL, ExtJS)
-					<br />
-					<img src="images/journey/vtt2.jfif" alt="" />
-				</blockquote>
-
-				<h3>2011, em <a href="https://www.sp.senac.br/centrouniversitario">Centro Universitário Senac</a>, São Paulo.</h3>
-				<blockquote>
-					Bacharel em Sistemas de Informação.
-					<br />
-					<img src="images/journey/senac1.jfif" alt="" />
-					<img src="images/journey/sisti2.png" alt="" />
-				</blockquote>
-
-				<h3>2012, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Analista de Sistemas Jr, PRC WMS.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-				</blockquote>
-
-				<h3>2013, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Avaliação Diferenciado, PRC PJ e WMS.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-					<img src="images/journey/xy2.png" alt="" />
-				</blockquote>
-
-				<h3>2014, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Analista de Sistemas Pleno, PRC PF, PJ e WMS.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-				</blockquote>
-
-				<h3>2015, em <a href="https://www.fiap.com.br/">FIAP</a>, São Paulo.</h3>
-				<blockquote>
-					MBA em Engenharia de Software Orientada à Serviços. API GD.
-					<br />
-					<img src="images/journey/fiap1.png" alt="" />
-				</blockquote>
-
-				<h3>2016, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					De "Projetos" para "Sustentação", SUP APL INT.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-				</blockquote>
-
-				<h3>2017, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Célula Centrais e Agências / Internet e Mobile, Squad Cross.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-				</blockquote>
-
-				<h3>2018, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Analisda de Sistemas Sênior, Squad Cross. MasterTech.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-					<img src="images/journey/mastertech1.jpg" alt="" />
-				</blockquote>
-
-				<h3>2019, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Avaliação Destaque, Mérito e Reestruturação do Suporte em Modelo Ágil, Squad Like a Bus / iLego Factory.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-					<img src="images/journey/xy2.png" alt="" />
-				</blockquote>
-
-				<h3>2020, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Migraçao Node JS e Tutoria Estagiário, Squad iLego Factory
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-					<img src="images/journey/node1.png" alt="" />
-				</blockquote>
-
-				<h3>2021, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Product Owner, Segurança de APIs, Squad iLego Factory / iLego Titans.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-					<img src="images/journey/po1.jfif" alt="" />
-				</blockquote>
-
-				
-				<h3>2022, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					ReHost AWS APIs, Squad iLego Factory / Developer's Office.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-					<img src="images/journey/aws1.png" alt="" />
-				</blockquote>
-
-				<h3>2023, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Mapa de Habilidades de Tencologia (STA), Squad Gestão de Habilidades.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-					<img src="images/journey/python1.png" alt="" />
-				</blockquote>
-
-				<h3>2024, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Tech Lead, Nova Plataforma do Mapa em Angular e Go, Squad Gestão de Habilidades.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-					<img src="images/journey/tech_lead.jpg" alt="" />
-				</blockquote>
-
-				<h3>2025, em <a href="https://www.itau.com.br/">Itaú Unibanco S.A.</a>, São Paulo.</h3>
-				<blockquote>
-					Product Manager, Service Mesh Istio (EKS), Squad Poseidon.
-					<br />
-					<img src="images/journey/itau2.png" alt="" />
-					<img src="images/journey/product_manager.jpg" alt="" />
-				</blockquote>
-
-			</div>
-		</div>
-
-		<!-- Footer -->
-		<footer id="footer">
-			<div class="inner">
-				<section>
-					<h2>Entre em contato</h2>
-					<form method="post" action="https://formsubmit.co/edmilsonaraujo@outlook.com">
-						<div class="fields">
-							<div class="field half">
-								<input type="text" name="name" id="name" placeholder="Nome" required />
-							</div>
-							<div class="field half">
-								<input type="email" name="email" id="email" placeholder="Email" required />
-							</div>
-							<div class="field">
-								<textarea name="message" id="message" placeholder="Mensagem" required></textarea>
-							</div>
-							<input type="hidden" name="_subject" value="Novo e-mail vindo do site pessoal!">
-							<input type="hidden" name="_next" value="https://www.eddyaraujo.com/send.html">
-						</div>
-						<ul class="actions">
-							<li><input type="submit" value="Enviar" class="primary" /></li>
-						</ul>
-					</form>
-				</section>
-				<section>
-					<h2>Follow</h2>
-					<ul class="icons">
-						<li><a href="https://twitter.com/Eddy_Araujo" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://www.facebook.com/edmilson.araujo.79" class="icon brands style2 fa-facebook-f"><span class="label">Facebook</span></a></li>
-						<li><a href="https://www.instagram.com/eddy_araujo/" class="icon brands style2 fa-instagram"><span class="label">Instagram</span></a></li>
-						<li><a href="https://www.linkedin.com/in/edmilson-junior-98124047/" class="icon brands style2 fa-linkedin"><span class="label">LinkedIn</span></a></li>
-						<li><a href="https://github.com/eddyaraujo" class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>
-						<li><a href="https://eddyaraujo.wordpress.com/" class="icon brands style2 fa-wordpress"><span class="label">WordPress</span></a></li>
-						<li><a href="#" class="icon solid style2 fa-phone"><span class="label">Phone</span></a></li>
-						<li><a href="mailto:edmilsonaraujo@outlook.com" class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
-					</ul>
-				</section>
-				<ul class="copyright">
-					<li>&copy; Eddy Araujo. All rights reserved</li>
-					<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-				</ul>
-			</div>
-		</footer>
-
-	</div>
-
-	<!-- Scripts -->
-	<script src="assets/js/jquery.min.js"></script>
-	<script src="assets/js/browser.min.js"></script>
-	<script src="assets/js/breakpoints.min.js"></script>
-	<script src="assets/js/util.js"></script>
-	<script src="assets/js/main.js"></script>
-
+  <script src="assets/js/site.js" defer></script>
 </body>
-
 </html>

@@ -1,179 +1,111 @@
-<!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-	<title>Leituras</title>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<noscript>
-		<link rel="stylesheet" href="assets/css/noscript.css" />
-	</noscript>
-	<style>
-		.topics {
-			height: 6em;
-
-			/* topo | direita | inferior | esquerda */
-			margin: 0px 0px 0px 0px !important;
-			/*margin: 0px 0px 0px 0px;*/
-			/*padding: -2px -3px -2px -2px;*/
-			padding: 0px 0px 0px 0px !important;
-			border: 0px;
-		}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leituras — Eddy Araujo</title>
+  <meta name="description" content="Leituras de Eddy Araujo: livros lidos, em leitura e na fila, sobre produto, liderança, DevOps, confiabilidade e estratégia.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Leituras — Eddy Araujo">
+  <meta property="og:description" content="Livros lidos, em leitura e na fila: produto, liderança, DevOps e confiabilidade.">
+  <meta property="og:url" content="https://eddyaraujo.com/books.html">
+  <meta property="og:image" content="https://eddyaraujo.com/images/who/eddy1.jpg">
+  <link rel="canonical" href="https://eddyaraujo.com/books.html">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    // Aplica o tema salvo antes da pintura para evitar piscada.
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) { /* sem armazenamento: usa o tema do sistema */ }
+    })();
+  </script>
 </head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<body class="is-preload">
-	<!-- Wrapper -->
-	<div id="wrapper">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Eddy Araujo</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="journey.html">Jornada</a></li>
+          <li><a href="books.html" aria-current="page">Leituras</a></li>
+          <li><a href="https://eddyaraujo.wordpress.com/" target="_blank" rel="noopener">Blog</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Alternar tema claro e escuro">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <a class="btn btn-primary btn-small" href="https://www.linkedin.com/in/edmilson-araujo-98124047" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </header>
 
-		<!-- Header -->
-		<header id="header">
-			<div class="inner">
+  <main id="conteudo">
+    <section class="page-head container" aria-labelledby="leituras-titulo">
+      <h1 id="leituras-titulo">Leituras</h1>
+      <p>Livros que li, que estou lendo e que estão na fila, principalmente sobre produto, liderança, DevOps e confiabilidade.</p>
+    </section>
 
-				<!-- Logo -->
-				<a href="index.html" class="logo">
-					<span class="symbol"><img src="images/logo.svg" alt="" /></span><span class="title">Site Pessoal do Eddy</span>
-				</a>
+    <section class="section container" aria-labelledby="lidos-titulo">
+      <h2 id="lidos-titulo">Lidos</h2>
+      <ul class="book-list">
+        <li><a href="https://www.google.com.br/search?q=o+projeto+fenix+gene+kim" target="_blank" rel="noopener">O Projeto Fênix</a> <span class="book-author">Gene Jim, Kevin Behr e George Spafford</span></li>
+      </ul>
+    </section>
 
-				<!-- Nav -->
-				<nav>
-					<ul>
-						<li><a href="#menu">Menu</a></li>
-					</ul>
-				</nav>
+    <section class="section container" aria-labelledby="em-leitura-titulo">
+      <h2 id="em-leitura-titulo">Em leitura</h2>
+      <ul class="book-list">
+        <li><a href="https://www.google.com.br/search?q=avalie+o+que+importa+john+doerr" target="_blank" rel="noopener">Avalie o que Importa</a> <span class="book-author">John Doerr</span></li>
+      </ul>
+    </section>
 
-			</div>
-		</header>
+    <section class="section container" aria-labelledby="para-ler-titulo">
+      <h2 id="para-ler-titulo">Para ler</h2>
+      <ul class="book-list">
+        <li><a href="https://www.google.com.br/search?q=pipeline+de+lideranca+ram+charam" target="_blank" rel="noopener">Pipeline de Liderança</a> <span class="book-author">Ram Charam</span></li>
+        <li><a href="https://www.google.com.br/search?q=inspirado+marty+cagan" target="_blank" rel="noopener">Inspirado</a> <span class="book-author">Marty Cagan</span></li>
+        <li><a href="https://www.google.com.br/search?q=empowered+marty+cagan" target="_blank" rel="noopener">Empowered</a> <span class="book-author">Marty Cagan</span></li>
+        <li><a href="https://www.google.com.br/search?q=oportunidades+disfarcadas+carlos+domingos" target="_blank" rel="noopener">Oportunidades Disfarçadas</a> <span class="book-author">Carlos Domingos</span></li>
+        <li><a href="https://www.google.com.br/search?q=nao+e+sorte+eliyahu+goldratt" target="_blank" rel="noopener">Não é sorte</a> <span class="book-author">Eliyahu M. Goldratt</span></li>
+        <li><a href="https://www.google.com.br/search?q=accelerate+nicole+forsgren" target="_blank" rel="noopener">Accelerate</a> <span class="book-author">Nicole Forsgren, Jez Humble, Gene Kim</span></li>
+        <li><a href="https://www.google.com.br/search?q=the+Unicorn+Project+gene+kim" target="_blank" rel="noopener">The Unicorn Project</a> <span class="book-author">Gene Jim</span></li>
+        <li><a href="https://www.google.com.br/search?q=poder+sem+limites+tony+robbins" target="_blank" rel="noopener">Poder sem Limites</a> <span class="book-author">Tony Robbins</span></li>
+        <li><a href="https://www.google.com.br/search?q=Kanban+David+Anderson" target="_blank" rel="noopener">Kanban</a> <span class="book-author">David J. Anderson, Donald G Reinertsen</span></li>
+        <li><a href="https://www.google.com.br/search?q=Engenharia+de+Confiabilidade+do+google+Jenniffer+Petoff" target="_blank" rel="noopener">Engenharia de Confiabilidade do Google</a> <span class="book-author">Jenniffer Petoff</span></li>
+        <li><a href="https://www.google.com.br/search?q=Team+Topologies+Matthew+Skelton" target="_blank" rel="noopener">Team Topologies</a> <span class="book-author">Matthew Skelton</span></li>
+        <li><a href="https://www.google.com.br/search?q=Entrega+Continua+David+Farley" target="_blank" rel="noopener">Entrega Contínua</a> <span class="book-author">David Farley, Jez Humble</span></li>
+        <li><a href="https://www.google.com.br/search?q=The+Site+Reliability+Workbook+Betsy+Beyer" target="_blank" rel="noopener">The Site Reliability Workbook</a> <span class="book-author">Betsy Beyer, Niall Richard Murphy, ...</span></li>
+        <li><a href="https://www.google.com.br/search?q=DevOps+Nativo+de+Nuvem+com+Kubernetes+Justin+Domingus" target="_blank" rel="noopener">DevOps Nativo de Nuvem com Kubernetes</a> <span class="book-author">Justin Domingus, John Arundel</span></li>
+        <li><a href="https://www.google.com.br/search?q=The+Visible+Ops+Handbook+Gene+Kim" target="_blank" rel="noopener">The Visible Ops Handbook</a> <span class="book-author">Gene Kim, Kevin Behr, George Spafford</span></li>
+        <li><a href="https://www.google.com.br/search?q=A+Arte+da+Guerra+Sun+Tzu" target="_blank" rel="noopener">A Arte da Guerra</a> <span class="book-author">Sun Tzu</span></li>
+      </ul>
+    </section>
+  </main>
 
-		<!-- Menu -->
-		<nav id="menu">
-			<h2>Menu</h2>
-			<ul>
-				<li><a href="index.html">Home</a></li>
-				<li><a href="who.html">Quem somos</a></li>
-				<li><a href="journey.html">Jornada</a></li>
-				<li><a href="objectives.html">Objetivos</a></li>
-				<li><a href="books.html">Leituras</a></li>
-				<li><a href="https://eddyaraujo.wordpress.com/">Blog</a></li>
-				<li><a href="https://github.com/eddyaraujo/site-pessoal">Repositório</a></li>
-			</ul>
-		</nav>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="ano-atual">2026</span> Eddy Araujo</p>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/edmilson-araujo-98124047" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/eddyaraujo" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.instagram.com/eddy_araujo/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://github.com/eddyaraujo/site-pessoal" target="_blank" rel="noopener">Código deste site</a></li>
+      </ul>
+    </div>
+  </footer>
 
-		<!-- Main -->
-		<div id="main">
-			<div class="inner">
-				<h1>Leituras</h1>
-
-				<h2>Lidos</h2>
-				<ul>
-					<li><a href="https://www.google.com.br/search?q=o+projeto+fenix+gene+kim">O Projeto Fênix</a> - Gene
-						Jim, Kevin Behr e George Spafford.</li>
-				</ul>
-				<h2>Em leitura</h2>
-				<ul>
-					<li><a href="https://www.google.com.br/search?q=avalie+o+que+importa+john+doerr">Avalie o que
-							Importa</a> - John Doerr.</li>
-				</ul>
-				<h2>Para ler</h2>
-				<ul>
-					<li><a href="https://www.google.com.br/search?q=pipeline+de+lideranca+ram+charam">Pipeline de
-							Liderança</a> - Ram Charam;</li>
-					<li><a href="https://www.google.com.br/search?q=inspirado+marty+cagan">Inspirado</a> - Marty Cagan;
-					</li>
-					<li><a href="https://www.google.com.br/search?q=empowered+marty+cagan">Empowered</a> - Marty Cagan;
-					</li>
-					<li><a href="https://www.google.com.br/search?q=oportunidades+disfarcadas+carlos+domingos">Oportunidades
-							Disfarçadas</a> - Carlos Domingos;</li>
-					<li><a href="https://www.google.com.br/search?q=nao+e+sorte+eliyahu+goldratt">Não é sorte</a> -
-						Eliyahu M. Goldratt;</li>
-					<li><a href="https://www.google.com.br/search?q=accelerate+nicole+forsgren">Accelerate</a> - Nicole
-						Forsgren, Jez Humble, Gene Kim;</li>
-					<li><a href="https://www.google.com.br/search?q=the+Unicorn+Project+gene+kim">The Unicorn
-							Project</a> - Gene Jim;</li>
-					<li><a href="https://www.google.com.br/search?q=poder+sem+limites+tony+robbins">Poder sem
-							Limites</a> - Tony Robbins;</li>
-					<li><a href="https://www.google.com.br/search?q=Kanban+David+Anderson">Kanban</a> - David J.
-						Anderson, Donald G Reinertsen;</li>
-					<li><a
-							href="https://www.google.com.br/search?q=Engenharia+de+Confiabilidade+do+google+Jenniffer+Petoff">Engenharia
-							de Confiabilidade do Google;</a> - Jenniffer Petoff;</li>
-					<li><a href="https://www.google.com.br/search?q=Team+Topologies+Matthew+Skelton">Team Topologies</a>
-						- Matthew Skelton;</li>
-					<li><a href="https://www.google.com.br/search?q=Entrega+Continua+David+Farley">Entrega Contínua</a>
-						- David Farley, Jez Humble;</li>
-					<li><a href="https://www.google.com.br/search?q=The+Site+Reliability+Workbook+Betsy+Beyer">The Site
-							Reliability Workbook</a> - Betsy Beyer, Niall Richard Murphy, ...;</li>
-					<li><a
-							href="https://www.google.com.br/search?q=DevOps+Nativo+de+Nuvem+com+Kubernetes+Justin+Domingus">DevOps
-							Nativo de Nuvem com Kubernetes</a> - Justin Domingus, John Arundel;</li>
-					<li><a href="https://www.google.com.br/search?q=The+Visible+Ops+Handbook+Gene+Kim">The Visible Ops
-							Handbook</a> - Gene Kim, Kevin Behr, George Spafford;</li>
-					<li><a href="https://www.google.com.br/search?q=A+Arte+da+Guerra+Sun+Tzu">A Arte da Guerra</a> - Sun
-						Tzu.</li>
-				</ul>
-
-			</div>
-		</div>
-
-		<!-- Footer -->
-		<footer id="footer">
-			<div class="inner">
-				<section>
-					<h2>Entre em contato</h2>
-					<form method="post" action="https://formsubmit.co/edmilsonaraujo@outlook.com">
-						<div class="fields">
-							<div class="field half">
-								<input type="text" name="name" id="name" placeholder="Nome" required />
-							</div>
-							<div class="field half">
-								<input type="email" name="email" id="email" placeholder="Email" required />
-							</div>
-							<div class="field">
-								<textarea name="message" id="message" placeholder="Mensagem" required></textarea>
-							</div>
-							<input type="hidden" name="_subject" value="Novo e-mail vindo do site pessoal!">
-							<input type="hidden" name="_next" value="https://www.eddyaraujo.com/send.html">
-						</div>
-						<ul class="actions">
-							<li><input type="submit" value="Enviar" class="primary" /></li>
-						</ul>
-					</form>
-				</section>
-				<section>
-					<h2>Follow</h2>
-					<ul class="icons">
-						<li><a href="https://twitter.com/Eddy_Araujo" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://www.facebook.com/edmilson.araujo.79" class="icon brands style2 fa-facebook-f"><span class="label">Facebook</span></a></li>
-						<li><a href="https://www.instagram.com/eddy_araujo/" class="icon brands style2 fa-instagram"><span class="label">Instagram</span></a></li>
-						<li><a href="https://www.linkedin.com/in/edmilson-junior-98124047/" class="icon brands style2 fa-linkedin"><span class="label">LinkedIn</span></a></li>
-						<li><a href="https://github.com/eddyaraujo" class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>
-						<li><a href="https://eddyaraujo.wordpress.com/" class="icon brands style2 fa-wordpress"><span class="label">WordPress</span></a></li>
-						<li><a href="#" class="icon solid style2 fa-phone"><span class="label">Phone</span></a></li>
-						<li><a href="mailto:edmilsonaraujo@outlook.com" class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
-					</ul>
-				</section>
-				<ul class="copyright">
-					<li>&copy; Eddy Araujo. All rights reserved</li>
-					<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-				</ul>
-			</div>
-		</footer>
-
-	</div>
-
-	<!-- Scripts -->
-	<script src="assets/js/jquery.min.js"></script>
-	<script src="assets/js/browser.min.js"></script>
-	<script src="assets/js/breakpoints.min.js"></script>
-	<script src="assets/js/util.js"></script>
-	<script src="assets/js/main.js"></script>
-
+  <script src="assets/js/site.js" defer></script>
 </body>
-
 </html>
