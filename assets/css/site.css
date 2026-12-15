@@ -140,7 +140,7 @@ a:hover { color: var(--accent-hover); }
   border-radius: 0.5rem;
   color: var(--text);
   font-size: 1.125rem;
-  padding: 0.25rem 0.625rem;
+  padding: 0.625rem 0.875rem; min-height: 2.75rem;
   cursor: pointer;
 }
 
@@ -149,8 +149,8 @@ a:hover { color: var(--accent-hover); }
   border: 1px solid var(--border);
   border-radius: 999px;
   color: var(--text);
-  width: 2.25rem;
-  height: 2.25rem;
+  width: 2.75rem;
+  height: 2.75rem;
   font-size: 1rem;
   cursor: pointer;
   display: inline-flex;
@@ -384,3 +384,30 @@ a:hover { color: var(--accent-hover); }
 .book-list a:hover { text-decoration: underline; }
 .book-author { color: var(--muted); }
 .book-author::before { content: "— "; }
+
+/* Etapa 4: acessibilidade, imagens e galeria do TDC 2024 */
+img { max-width: 100%; height: auto; }
+.hero-photo { height: 10rem; }
+@media (min-width: 40rem) { .hero-photo { height: 13.75rem; } }
+.photo-row img { height: 9rem; }
+.timeline-images img { height: auto; }
+.site-nav a { display: inline-block; padding-block: 0.625rem; }
+.footer-links a { display: inline-block; padding-block: 0.625rem; }
+.brand { display: inline-block; padding-block: 0.5rem; }
+.book-list a { display: inline-block; padding-block: 0.25rem; }
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+@media (min-width: 40rem) {
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+}
+.gallery figure { margin: 0; }
+.gallery img {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
