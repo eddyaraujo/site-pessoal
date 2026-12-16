@@ -443,3 +443,10 @@ img { max-width: 100%; height: auto; }
   height: 1.125rem;
   flex: none;
 }
+
+/* PDI em OKRs */
+.okr h2 { margin: 0 0 0.75rem; font-size: 1.25rem; }
+.okr-objective { color: var(--text); }
+.okr-krs { margin: 0 0 0.75rem; padding-left: 1.25rem; color: var(--muted); }
+.okr-krs li { margin-bottom: 0.375rem; }
+.okr-krs strong, .okr-evidence strong { color: var(--text); }
